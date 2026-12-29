@@ -26,7 +26,7 @@ For a local preview, `npm run build`, then serve `dist` with `python3 -m http.se
 The companion page at https://www.tayloroneal.com/yoga/ai/ uses the same generator and has its own canonical URL. To refresh it from this checkout:
 
 ```sh
-node scripts/build-site.mjs --personal --out /absolute/path/to/tayloroneal-site/public/yoga/ai
+node scripts/build-site.mjs --personal --out /absolute/path/to/your-site/public/yoga/ai
 ```
 
 Review and commit those generated files in the personal-site repository separately. It requires no live GitHub API call or runtime iframe. `source.json` records the most recent commit touching `skills/`; source links pin that revision. A content change requires regenerating both websites. The generator should run after skill changes are committed so source links identify the published content.
